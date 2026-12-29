@@ -32,3 +32,9 @@ Create `NOTES.md` with that exact line. No other file changes, and no code, test
 ## Test Plan
 
 Nothing to walk: a single documentation file with nothing to deploy or run.
+
+## Implementation Plans
+
+| Plan | Repo | File | Depends on |
+|------|------|------|------------|
+| 2026-12-batch-grant-walk-c6c094b--notes-md | `derio-net/fr-cloud-grant-walk` | `2026-12-batch-grant-walk-c6c094b--notes-md` | — |

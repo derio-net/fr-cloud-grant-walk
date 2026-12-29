@@ -106,8 +106,12 @@ steps:
             code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
             changes: []
             predecessor: 183f366af5f86a7a0651ea832050e28fd7ba7bff63e6f07dfea8c927a8022f38
-            revision: 71c743a8e118e35c74be6119702499d96a874bec170ad76b7dceee6d77b609c8
-            transitions: []
+            revision: 177e7ba6371eca93b3315cab88310fc68fc0f912bd24ad162d4a68d979eee31d
+            transitions:
+            - predecessor: 71c743a8e118e35c74be6119702499d96a874bec170ad76b7dceee6d77b609c8
+              event: plan-table
+              results:
+                spec: 882728013d0cce93b6e999b97bb6966d6ae522cd9c1f4e5f9449134e5c5988df
           harness: claude-code
           model: claude-sonnet-5-6
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
