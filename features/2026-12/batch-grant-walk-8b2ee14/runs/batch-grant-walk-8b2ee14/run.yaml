@@ -247,7 +247,52 @@ steps:
           reviewer: a240c3868e5ad2087
           findings: plan-refactor-reason,plan-diff-check
   plan-review:
-    state: pending
+    state: running
+    at: '2026-12-29T14:29:54+00:00'
+    units:
+      step/plan-review:
+        attempts:
+        - dispatched: '2026-12-29T14:29:54+00:00'
+          ticket:
+            id: 265b20e9df7db93f01cccd94007ac3970b652a5332cc32418399f561925fc1b1
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-8b2ee14
+            station: engine
+            terms:
+              step: plan-review
+              kind: cli
+              agent: null
+              tier: null
+              skills: []
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - spec
+              - plan
+              emits: []
+              evidence: []
+              executor: engine
+              station_defaulted: false
+            references:
+              spec: spec:2026-12-batch-grant-walk-8b2ee14
+              plan: plan:2026-12-batch-grant-walk-8b2ee14--notes
+            effect: command
+            inputs:
+              spec: c34e8064e5e2d7cbb9ed9027db8101616053fefe22982444814efcf0b17642b2
+              plan: 892a218f7655af8ef25a913348e05be24f863a0c5134e8b4f8c4d9081dd9cfb1
+            product_head: 65455b94ba4b606727b5e5261bfd38530d8226a8
+            code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
+            changes: []
+            predecessor: 3cd9ecf3e8a0d7b176faf6bbec7db1e2fe399c03afe0a3b0ab1b4523919feff7
+            revision: 9cd1415ab6d5d7e065213bcfb4d3001408af39ef8ad7f931f71e00954ff39358
+            transitions: []
   implement:
     state: pending
     members:
