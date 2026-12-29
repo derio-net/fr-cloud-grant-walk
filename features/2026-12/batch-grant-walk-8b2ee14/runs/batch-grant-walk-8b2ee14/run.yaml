@@ -352,10 +352,15 @@ steps:
             code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
             changes: []
             predecessor: 9c71c44e5101b9b78ad8d0d38041e17bc11106d0dfe447b93a096d513e72b088
-            revision: 737450c3120cea638f354073d47b8ddf07526cfc40c0477f4a7e2865672bcfdc
-            transitions: []
+            revision: 19c73749031423f9ef8b68b0a71e44bc8af306f92429456bcad0e7e5246f69ad
+            transitions:
+            - predecessor: 737450c3120cea638f354073d47b8ddf07526cfc40c0477f4a7e2865672bcfdc
+              event: claim
+              results: {}
+          agent: a3cdc4574f173523f
           agent_type: super-fr:fr-phase-executor
           harness: claude-code
+          model: claude-haiku-5-5
           tier: mechanical
           bound: claude-haiku-5-5
           session: a433d804-bbcc-5b8d-b593-4ff8dff25d5d
