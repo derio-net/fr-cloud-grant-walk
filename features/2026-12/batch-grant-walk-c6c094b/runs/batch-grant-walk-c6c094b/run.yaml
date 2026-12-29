@@ -254,7 +254,7 @@ steps:
     - review-phase
     units:
       phase/1/implement-phase:
-        state: running
+        state: done
         attempts:
         - dispatched: '2026-12-29T18:16:36+00:00'
           ticket:
@@ -303,12 +303,20 @@ steps:
             - predecessor: eed74f4877b94a94d1454e6a6f4a08f4184bf97cdaa25d5d94cca88434d9d4c6
               event: claim
               results: {}
+            receipt: 8bb27377b6763181519464ba880b210b7e30062f05967376a64311f47439a6d1
+            results:
+              plan: 4d1968b19989983ba9a35abd647a8789915e6569425340534e947f069d741aea
           agent: a5ecd9b849ac53378
           agent_type: super-fr:fr-phase-executor
           harness: claude-code
+          model: claude-haiku-5-5
           tier: mechanical
           bound: haiku
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
+          returned: '2026-12-29T18:17:30+00:00'
+          outcome: done
+        evidence:
+          visual: none
   journal-check:
     state: pending
   lens-review:
