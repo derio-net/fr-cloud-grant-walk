@@ -504,8 +504,10 @@ steps:
           findings: none
           lenses: none
   deliver:
-    state: running
-    at: '2026-12-29T18:24:36+00:00'
+    state: done
+    at: '2026-12-29T18:26:46+00:00'
+    emitted:
+      pr: https://github.com/derio-net/fr-cloud-grant-walk/pull/2
     units:
       step/deliver:
         attempts:
@@ -563,9 +565,19 @@ steps:
               event: evidence
               results:
                 pr: https://github.com/derio-net/fr-cloud-grant-walk/pull/2
+            receipt: 8613ed01bf52bc2fcfb3a9dcecbf672f7ee08c6bfe945b27534642da1048572d
+            results: {}
           harness: claude-code
           model: claude-sonnet-5-6
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
+          returned: '2026-12-29T18:26:41+00:00'
+          outcome: done
+        evidence:
+          tests: full-suite.log@052ade529f05;base=65455b94ba4b606727b5e5261bfd38530d8226a8;tree=8ef665f9e8becc2921c7c4998853df505a233c027d6d6139fc7cf96e257b5388
+          proportionality: 65455b94ba4b606727b5e5261bfd38530d8226a8:1554eb3cf3f8218ed8cd5f23b5826bf7f8aa790697cfeaffafb713b70abf330f
+          docs: none
+          visual: none
+          settle: managed
 execution:
   workflow: f4687133148582a94c861174b8f6199c18ae29b3aa71cee9988ff5a61c8e413a
   schema_version: d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35

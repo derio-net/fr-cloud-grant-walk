@@ -53,3 +53,10 @@ row_kinds:
 run_gate: none
 run_kind: none
 ```
+
+<!-- fr:journal kind=discovery scope=spec id=test-plan-step-1 created=2026-12-29T18:26:46+00:00 -->
+### test-plan-step-1 · discovery · Test Plan step 1: n/a
+
+Step: Nothing to walk: a single documentation file with nothing to deploy or run.
+
+Reason: the step declares nothing to walk (recorded at deliver, R10)
