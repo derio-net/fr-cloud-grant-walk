@@ -3,7 +3,7 @@ run: 2026-12-batch-grant-walk-c6c094b
 workflow: fr-goal-light@2
 branch: feat/batch-grant-walk-c6c094b
 started: '2026-12-29T18:13:20+00:00'
-cursor: implement
+cursor: journal-check
 steps:
   brainstorm:
     state: done
@@ -247,8 +247,8 @@ steps:
           returned: '2026-12-29T18:16:32+00:00'
           outcome: done
   implement:
-    state: running
-    at: '2026-12-29T18:17:35+00:00'
+    state: done
+    at: '2026-12-29T18:24:16+00:00'
     members:
     - implement-phase
     - review-phase
@@ -318,7 +318,7 @@ steps:
         evidence:
           visual: none
       phase/1/review-phase:
-        state: running
+        state: done
         attempts:
         - dispatched: '2026-12-29T18:17:35+00:00'
           ticket:
@@ -371,10 +371,20 @@ steps:
             predecessor: 2e695dc0208197bd352844ae0c1cb0c05595b95713b6727bc34f4de1c354a26a
             revision: 61ac443d9dd4f73b1251e6c047d4e73115d52481c37f8c520613a48e73b8cce6
             transitions: []
+            receipt: b2dff651884e6abb8c8750ea148b9a308e0601f44b8e11829a6c3a8fbbf7038e
+            results:
+              journal:plan: aaf1725db50508202a42921c53b5c1995f93c1e9fc88c62bba75856cfa54e28d
             journaled: 1
           harness: claude-code
           model: claude-sonnet-5-6
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
+          returned: '2026-12-29T18:24:16+00:00'
+          outcome: done
+        evidence:
+          review: review-p1
+          reviewer: a3a6682291c6ab082
+          visual: none
+          findings: none
   journal-check:
     state: pending
   lens-review:
