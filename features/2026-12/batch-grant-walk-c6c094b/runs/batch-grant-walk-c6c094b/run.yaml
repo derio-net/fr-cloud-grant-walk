@@ -298,8 +298,12 @@ steps:
             code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
             changes: []
             predecessor: 6d16f162d5624ffc38ffbedfcb508e07ec1abc0721c7c62c4302cecc12bb7cb6
-            revision: eed74f4877b94a94d1454e6a6f4a08f4184bf97cdaa25d5d94cca88434d9d4c6
-            transitions: []
+            revision: abdf7200d942ad1ffb50a7ad6a1692b81a99c2a076cbc251b0b537025e1a0fc3
+            transitions:
+            - predecessor: eed74f4877b94a94d1454e6a6f4a08f4184bf97cdaa25d5d94cca88434d9d4c6
+              event: claim
+              results: {}
+          agent: a5ecd9b849ac53378
           agent_type: super-fr:fr-phase-executor
           harness: claude-code
           tier: mechanical
