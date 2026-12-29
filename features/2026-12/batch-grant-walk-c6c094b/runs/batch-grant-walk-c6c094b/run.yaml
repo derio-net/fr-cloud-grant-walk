@@ -3,7 +3,7 @@ run: 2026-12-batch-grant-walk-c6c094b
 workflow: fr-goal-light@2
 branch: feat/batch-grant-walk-c6c094b
 started: '2026-12-29T18:13:20+00:00'
-cursor: spec-plan-review
+cursor: plan-review
 steps:
   brainstorm:
     state: done
@@ -125,8 +125,8 @@ steps:
         evidence:
           single-phase: phase 1
   spec-plan-review:
-    state: running
-    at: '2026-12-29T18:15:40+00:00'
+    state: done
+    at: '2026-12-29T18:16:25+00:00'
     units:
       step/spec-plan-review:
         attempts:
@@ -177,11 +177,21 @@ steps:
             predecessor: 621c53a00b9d586b60dbb49a7c669f65de31a07764de49a45a2fb450f2057d2b
             revision: c27bee2da3e6fc12a05911aec484a1a7363d86d8b9f6b9ceefe02c15088c6f92
             transitions: []
+            receipt: 67c732699c1f85cce2ef8d12436950d2f98e7788a956fb4f9b9815b3bcb18324
+            results: {}
+          agent: a09ca534d0dea4609
           agent_type: super-fr:fr-spec-reviewer
           harness: claude-code
+          model: claude-opus-5-6
           tier: hard
           bound: opus
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
+          returned: '2026-12-29T18:16:25+00:00'
+          outcome: done
+        evidence:
+          review: spec-review
+          reviewer: a09ca534d0dea4609
+          findings: s1
   plan-review:
     state: pending
   implement:
