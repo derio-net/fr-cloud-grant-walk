@@ -20,7 +20,7 @@ tasks:
       RED: run `test "$(cat NOTES.md)" = 'Trial repo for walking through the super-fr Cloud worker grant flow.' && test "$(wc -l < NOTES.md)" -eq 1` from the workspace root and see it fail because NOTES.md does not exist.
   - id: P1.T1.S2
     text: |-
-      GREEN: create NOTES.md holding exactly the line `Trial repo for walking through the super-fr Cloud worker grant flow.` plus a newline, rerun the check from S1 and see it pass, then commit NOTES.md alone with subject `docs(notes): say what this repo is for (#1)`.
+      GREEN: create NOTES.md holding exactly the line `Trial repo for walking through the super-fr Cloud worker grant flow.` plus a newline, rerun the check from S1 and see it pass, then commit NOTES.md alone with subject `docs(notes): say what this repo is for (#1)`. After the commit, run `git diff --name-only origin/main...HEAD` and expect exactly `NOTES.md`. No refactor step: one line of text, no code to restructure.
 state:
   steps:
     P1.T1.S1:
