@@ -301,10 +301,64 @@ steps:
           returned: '2026-12-29T14:29:56+00:00'
           outcome: done
   implement:
-    state: pending
+    state: running
+    at: '2026-12-29T14:30:02+00:00'
     members:
     - implement-phase
     - review-phase
+    units:
+      phase/1/implement-phase:
+        state: running
+        attempts:
+        - dispatched: '2026-12-29T14:30:02+00:00'
+          ticket:
+            id: 454cb1f59a16d687ead828d9ac20bca88f341c2f2783fabbd9a63bd093ce291b
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-8b2ee14
+            station: developer
+            terms:
+              step: implement-phase
+              kind: agent
+              agent: super-fr:fr-phase-executor
+              tier: mechanical
+              skills: []
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - spec
+              - plan
+              emits:
+              - journal:plan
+              - plan:ticks
+              evidence:
+              - visual
+              executor: dispatch
+              station_defaulted: false
+            references:
+              spec: spec:2026-12-batch-grant-walk-8b2ee14
+              plan: plan:2026-12-batch-grant-walk-8b2ee14--notes
+            effect: agent
+            inputs:
+              spec: c34e8064e5e2d7cbb9ed9027db8101616053fefe22982444814efcf0b17642b2
+              plan: 892a218f7655af8ef25a913348e05be24f863a0c5134e8b4f8c4d9081dd9cfb1
+            product_head: 65455b94ba4b606727b5e5261bfd38530d8226a8
+            code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
+            changes: []
+            predecessor: 9c71c44e5101b9b78ad8d0d38041e17bc11106d0dfe447b93a096d513e72b088
+            revision: 737450c3120cea638f354073d47b8ddf07526cfc40c0477f4a7e2865672bcfdc
+            transitions: []
+          agent_type: super-fr:fr-phase-executor
+          harness: claude-code
+          tier: mechanical
+          bound: claude-haiku-5-5
+          session: a433d804-bbcc-5b8d-b593-4ff8dff25d5d
   journal-check:
     state: pending
   lens-review:
