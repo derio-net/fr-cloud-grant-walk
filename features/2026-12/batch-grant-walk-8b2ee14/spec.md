@@ -35,3 +35,9 @@ and `git diff --name-only origin/main...HEAD` naming only `NOTES.md`.
 ## Test Plan
 
 Nothing to walk: the whole change is one line of text, read in the PR review.
+
+## Implementation Plans
+
+| Plan | Repo | File | Depends on |
+|------|------|------|------------|
+| 2026-12-batch-grant-walk-8b2ee14--notes | `derio-net/fr-cloud-grant-walk` | `2026-12-batch-grant-walk-8b2ee14--notes` | — |
