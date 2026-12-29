@@ -386,7 +386,52 @@ steps:
           visual: none
           findings: none
   journal-check:
-    state: pending
+    state: running
+    at: '2026-12-29T18:24:20+00:00'
+    units:
+      step/journal-check:
+        attempts:
+        - dispatched: '2026-12-29T18:24:20+00:00'
+          ticket:
+            id: 23c56f7d3081627bb7f709a1af07dab2c9618ce67102df445b0f2566118e341a
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-c6c094b
+            station: engine
+            terms:
+              step: journal-check
+              kind: cli
+              agent: null
+              tier: null
+              skills: []
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - plan
+              - journal:plan
+              emits: []
+              evidence: []
+              executor: engine
+              station_defaulted: false
+            references:
+              plan: plan:2026-12-batch-grant-walk-c6c094b--notes-md
+              journal:plan: journal:plan:2026-12-batch-grant-walk-c6c094b--notes-md
+            effect: command
+            inputs:
+              plan: 4d1968b19989983ba9a35abd647a8789915e6569425340534e947f069d741aea
+              journal:plan: aaf1725db50508202a42921c53b5c1995f93c1e9fc88c62bba75856cfa54e28d
+            product_head: 9280baf85989904399abe0c44b2d8ba19fc7dfe0
+            code_tree: 8ef665f9e8becc2921c7c4998853df505a233c027d6d6139fc7cf96e257b5388
+            changes: []
+            predecessor: a212cf5e2d16e984b210f4c0ad6e2ef12b0d957c815226414421a5e96af479dd
+            revision: 12aa1179360d9ae8d2748fba47c994b3abe67e9011170321bbf9d9bace4be265
+            transitions: []
   lens-review:
     state: pending
   deliver:
