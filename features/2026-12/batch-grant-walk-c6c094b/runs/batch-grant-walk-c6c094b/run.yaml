@@ -125,7 +125,63 @@ steps:
         evidence:
           single-phase: phase 1
   spec-plan-review:
-    state: pending
+    state: running
+    at: '2026-12-29T18:15:40+00:00'
+    units:
+      step/spec-plan-review:
+        attempts:
+        - dispatched: '2026-12-29T18:15:40+00:00'
+          ticket:
+            id: 73ef70a280e10365dba6f752d147d859381bbb26114b4f7795cfd94cad5cc886
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-c6c094b
+            station: reviewer
+            terms:
+              step: spec-plan-review
+              kind: agent
+              agent: super-fr:fr-spec-reviewer
+              tier: hard
+              skills: []
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - spec
+              - plan
+              emits:
+              - journal:spec
+              - acceptance
+              - spec:edit
+              evidence:
+              - review
+              - reviewer
+              - findings
+              executor: dispatch
+              station_defaulted: false
+            references:
+              spec: spec:2026-12-batch-grant-walk-c6c094b
+              plan: plan:2026-12-batch-grant-walk-c6c094b--notes-md
+            effect: agent
+            inputs:
+              spec: 882728013d0cce93b6e999b97bb6966d6ae522cd9c1f4e5f9449134e5c5988df
+              plan: 655601a9bffeef2a5952da5af342abac444898ee16acf6aa67f540314cf7f665
+            product_head: 65455b94ba4b606727b5e5261bfd38530d8226a8
+            code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
+            changes: []
+            predecessor: 621c53a00b9d586b60dbb49a7c669f65de31a07764de49a45a2fb450f2057d2b
+            revision: c27bee2da3e6fc12a05911aec484a1a7363d86d8b9f6b9ceefe02c15088c6f92
+            transitions: []
+          agent_type: super-fr:fr-spec-reviewer
+          harness: claude-code
+          tier: hard
+          bound: opus
+          session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
   plan-review:
     state: pending
   implement:
