@@ -308,7 +308,7 @@ steps:
     - review-phase
     units:
       phase/1/implement-phase:
-        state: running
+        state: done
         attempts:
         - dispatched: '2026-12-29T14:30:02+00:00'
           ticket:
@@ -357,6 +357,9 @@ steps:
             - predecessor: 737450c3120cea638f354073d47b8ddf07526cfc40c0477f4a7e2865672bcfdc
               event: claim
               results: {}
+            receipt: 07e2100ff6ac1cf282add623c49ef8538b2035841d03b1f9b92c94188caa91d2
+            results:
+              plan: 0a814e648c6d0ce22fba60cb460926ee34ed365807e7ec1d5e35babe09a8e7ce
           agent: a3cdc4574f173523f
           agent_type: super-fr:fr-phase-executor
           harness: claude-code
@@ -364,6 +367,11 @@ steps:
           tier: mechanical
           bound: claude-haiku-5-5
           session: a433d804-bbcc-5b8d-b593-4ff8dff25d5d
+          returned: '2026-12-29T14:30:59+00:00'
+          outcome: done
+        evidence:
+          tests: phase1-tests.log@2e953ccfe87e;base=65455b94ba4b606727b5e5261bfd38530d8226a8;tree=66d19dbb25af810391f9b549b01c80452b2e8989aab863332488ec344cae716d
+          visual: none
   journal-check:
     state: pending
   lens-review:
