@@ -439,7 +439,63 @@ steps:
           returned: '2026-12-29T18:24:22+00:00'
           outcome: done
   lens-review:
-    state: pending
+    state: running
+    at: '2026-12-29T18:24:26+00:00'
+    units:
+      step/lens-review:
+        attempts:
+        - dispatched: '2026-12-29T18:24:26+00:00'
+          ticket:
+            id: 72f19cfbf30430cc1a75e9849d7d351bd1fe76f16537dcca3a74316fb8b04db0
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-c6c094b
+            station: reviewer
+            terms:
+              step: lens-review
+              kind: agent
+              agent: null
+              tier: standard
+              skills:
+              - superpowers:requesting-code-review
+              - superpowers:receiving-code-review
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - spec
+              - plan
+              emits:
+              - journal:plan
+              evidence:
+              - lenses
+              - review
+              - reviewer
+              - findings
+              executor: dispatch
+              station_defaulted: false
+            references:
+              spec: spec:2026-12-batch-grant-walk-c6c094b
+              plan: plan:2026-12-batch-grant-walk-c6c094b--notes-md
+            effect: agent
+            inputs:
+              spec: 882728013d0cce93b6e999b97bb6966d6ae522cd9c1f4e5f9449134e5c5988df
+              plan: 4d1968b19989983ba9a35abd647a8789915e6569425340534e947f069d741aea
+            product_head: 9280baf85989904399abe0c44b2d8ba19fc7dfe0
+            code_tree: 8ef665f9e8becc2921c7c4998853df505a233c027d6d6139fc7cf96e257b5388
+            changes: []
+            predecessor: f0c4cf7161268b33b195614dd758817df8d160bf732b223648e1467c3248363d
+            revision: 0a43e559bd0b6e0572ac193285bab9617b943cc6056afdedfc7c3e2ae055814d
+            transitions: []
+            journaled: 2
+          harness: claude-code
+          model: claude-sonnet-5-6
+          session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
   deliver:
     state: pending
 execution:
