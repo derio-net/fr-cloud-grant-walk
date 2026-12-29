@@ -61,7 +61,56 @@ steps:
           returned: '2026-12-29T14:27:36+00:00'
           outcome: done
   plan:
-    state: pending
+    state: running
+    at: '2026-12-29T14:27:41+00:00'
+    units:
+      step/plan:
+        attempts:
+        - dispatched: '2026-12-29T14:27:41+00:00'
+          ticket:
+            id: 9bb5943732a93fea8e81fb6ba0cbc6f1195dd41cd758826492731854eaf4ab4b
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-8b2ee14
+            station: architect
+            terms:
+              step: plan
+              kind: agent
+              agent: null
+              tier: null
+              skills:
+              - super-fr:fr-plan
+              requires:
+              - git
+              - tests
+              - scm
+              gate: null
+              coordinator: null
+              prerequisites:
+              - spec
+              emits:
+              - plan
+              - journal:plan
+              evidence:
+              - single-phase
+              executor: driver
+              station_defaulted: false
+            references:
+              spec: spec:2026-12-batch-grant-walk-8b2ee14
+            effect: agent
+            inputs:
+              spec: 7c679f5ec49b57eaa314d1ee8e7bd6cf82f915a25797395da012a0972b6badbb
+            product_head: 65455b94ba4b606727b5e5261bfd38530d8226a8
+            code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
+            changes: []
+            predecessor: 9caf7a73250057fc6e507c5a90b4b656774692be8db8d1599569f2fed5cec92f
+            revision: d6dcf43ab55ca5640a2c98c02cadf169dc546c04b44b5e4d32a96cc99873adad
+            transitions: []
+          harness: claude-code
+          model: claude-sonnet-5-6
+          session: a433d804-bbcc-5b8d-b593-4ff8dff25d5d
   spec-plan-review:
     state: pending
   plan-review:
