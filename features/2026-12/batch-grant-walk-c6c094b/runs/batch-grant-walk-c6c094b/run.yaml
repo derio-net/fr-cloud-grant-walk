@@ -557,8 +557,12 @@ steps:
             code_tree: 8ef665f9e8becc2921c7c4998853df505a233c027d6d6139fc7cf96e257b5388
             changes: []
             predecessor: fd3ed3de5dcec60268d2d93f60f46fc40e4a924170fbd3be1322b851826cf0b0
-            revision: 2883725aa9f2a84f6dab3b45a653317c2ec72c995115f315c5dd40020510162f
-            transitions: []
+            revision: b32e900e6cb336351d488dd5ddf90fcc89ae566390b5a545c445865f1993c149
+            transitions:
+            - predecessor: 2883725aa9f2a84f6dab3b45a653317c2ec72c995115f315c5dd40020510162f
+              event: evidence
+              results:
+                pr: https://github.com/derio-net/fr-cloud-grant-walk/pull/2
           harness: claude-code
           model: claude-sonnet-5-6
           session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
@@ -694,3 +698,4 @@ execution:
   7.0.station: 7e6c779e88ca6c81e3c66dbffce42d804c8f90ed1a97ca2c0f11d40771f93e20
 fr_version: 11.13.0
 issue: 1
+pr: https://github.com/derio-net/fr-cloud-grant-walk/pull/2
