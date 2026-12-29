@@ -6,7 +6,53 @@ started: '2026-12-29T18:13:20+00:00'
 cursor: brainstorm
 steps:
   brainstorm:
-    state: pending
+    state: blocked
+    at: '2026-12-29T18:13:23+00:00'
+    units:
+      step/brainstorm:
+        attempts:
+        - dispatched: '2026-12-29T18:13:23+00:00'
+          ticket:
+            id: da35d86cb72bae04684f91e8d718d16168ad4fc0243f3e85e3c5497fc516452a
+            number: 1
+            contract: f424e271177ae38e0f09df09458411b2b4768d260991cfdad31bd11120fced8a
+            space: quiet
+            repo: cda284447b51d4f86e1c0eb8b0c1860587ce322fe8c3b10993beb350aaf8c422
+            feature: 2026-12-batch-grant-walk-c6c094b
+            station: product-owner
+            terms:
+              step: brainstorm
+              kind: agent
+              agent: null
+              tier: null
+              skills:
+              - super-fr:fr-brainstorming
+              requires:
+              - git
+              - tests
+              - scm
+              gate: operator
+              coordinator: null
+              prerequisites: []
+              emits:
+              - spec
+              - journal:spec
+              - acceptance
+              evidence: []
+              executor: driver
+              station_defaulted: false
+            references: {}
+            effect: gate
+            inputs: {}
+            product_head: 65455b94ba4b606727b5e5261bfd38530d8226a8
+            code_tree: a211d0133f8b9a5d8913999cd8f37e1bdb8176e3a844bcc45fabe8a0c10ddd8f
+            changes: []
+            predecessor: d68ac94c15e9f4e51147de64c754a3ba7a48b6f62a6d135ecf7590d3ff687d20
+            revision: 2eb6f471d56698d84426c34415a7f8b36596580234e0e5bd1c25540285ff23c1
+            transitions: []
+          harness: claude-code
+          model: claude-sonnet-5-6
+          session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
   plan:
     state: pending
   spec-plan-review:
