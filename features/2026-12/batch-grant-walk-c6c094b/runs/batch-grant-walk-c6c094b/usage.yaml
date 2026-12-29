@@ -1,0 +1,68 @@
+schema_version: 3
+run: 2026-12-batch-grant-walk-c6c094b
+captures:
+- host: h-95e61b43
+  harness: claude-code
+  mode: external
+  captured_at: '2026-12-29T18:15:06+00:00'
+  at:
+  - resolve:brainstorm
+  sessions:
+  - session: 5e07ec60-5f91-58d9-9e2a-6d80676b8946
+    role: main
+    models:
+      claude-sonnet-5-6:
+        input: 47
+        cache_write: 96153
+        cache_read: 3148094
+        output: 12078
+        usd: null
+        usd_source: none
+    activity:
+      other:
+        usd: null
+        turns: 19
+      paperwork:
+        usd: null
+        turns: 6
+    steps:
+      (outside run):
+        usd: null
+        turns: 16
+        input: 32
+        cache_write: 81206
+        cache_read: 2091545
+        output: 7136
+      brainstorm:
+        usd: null
+        turns: 7
+        input: 15
+        cache_write: 14947
+        cache_read: 1056549
+        output: 4942
+    steps_by_role:
+      main:
+        (outside run):
+          usd: null
+          turns: 16
+          input: 32
+          cache_write: 81206
+          cache_read: 2091545
+          output: 7136
+        brainstorm:
+          usd: null
+          turns: 7
+          input: 15
+          cache_write: 14947
+          cache_read: 1056549
+          output: 4942
+    units:
+      step/brainstorm:
+        orchestrator:
+          usd: null
+          turns: 6
+          input: 13
+          cache_write: 14391
+          cache_read: 913681
+          output: 4729
+    unpriced: no-price-record
