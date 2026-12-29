@@ -14,6 +14,7 @@ rows:
     origin:
     - spec:2026-12-batch-grant-walk-c6c094b#R1
     levels: {}
-    status: not-implemented
-    notes: ''
+    status: manual
+    notes: 'NOTES.md added in 9280baf; content checked by reading the file and the diff''s
+      file list; no automated test (verify: none)'
     verify: none
