@@ -3,11 +3,14 @@ run: 2026-12-batch-grant-walk-8b2ee14
 workflow: fr-goal-light@2
 branch: feat/batch-grant-walk-8b2ee14
 started: '2026-12-29T14:11:55+00:00'
-cursor: brainstorm
+cursor: plan
 steps:
   brainstorm:
-    state: blocked
-    at: '2026-12-29T14:11:59+00:00'
+    state: done
+    at: '2026-12-29T14:27:36+00:00'
+    answered_by: operator
+    emitted:
+      spec: spec.md
     units:
       step/brainstorm:
         attempts:
@@ -50,9 +53,13 @@ steps:
             predecessor: 5f3c6933b219150a72adfbe0a85a7e52160fa49bccfbbcede5458694a18bb3ea
             revision: aba6bc422d255024c67718a1fbc8a572681dc3a79ff5b1dea6714da6775f6e67
             transitions: []
+            receipt: 0696319d42a91a4925d8bb43f9f2042f90a054dbf65b0f67612abce0e949393a
+            results: {}
           harness: claude-code
           model: claude-sonnet-5-6
           session: a433d804-bbcc-5b8d-b593-4ff8dff25d5d
+          returned: '2026-12-29T14:27:36+00:00'
+          outcome: done
   plan:
     state: pending
   spec-plan-review:
